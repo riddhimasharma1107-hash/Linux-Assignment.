@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux Assignments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>Linux Assignments</h1>
+        <p>BCA | Semester 1 | Shell Script</p>
+    </header>
+  
+    <!-- ASSIGNMENT 1 -->
+
+    <section class="assignment">
+      <div class="bottom-shape"></div>
+
+          <div class="terminal-header">
+             <h2>Assignment 1</h2>
+        </div>
+    <div class="question-grid">
+    <button onclick="showQuestion('q1')">Q1</button>
+    <button onclick="showQuestion('q2')">Q2</button>
+    <button onclick="showQuestion('q3')">Q3</button>
+    <button onclick="showQuestion('q4')">Q4</button>
+    <button onclick="showQuestion('q5')">Q5</button>
+    <button onclick="showQuestion('q6')">Q6</button>
+    <button onclick="showQuestion('q7')">Q7</button>
+    <button onclick="showQuestion('q8')">Q8</button>
+    <button onclick="showQuestion('q9')">Q9</button>
+    <button onclick="showQuestion('q10')">Q10</button>
+    <button onclick="showQuestion('q11')">Q11</button>
+    <button onclick="showQuestion('q12')">Q12</button>
+    <button onclick="showQuestion('q13')">Q13</button>
+    <button onclick="showQuestion('q14')">Q14</button>
+    <button onclick="showQuestion('q15')">Q15</button>
+    <button onclick="showQuestion('q16')">Q16</button>
+    <button onclick="showQuestion('q17')">Q17</button>
+    <button onclick="showQuestion('q18')">Q18</button>
+    <button onclick="showQuestion('q19')">Q19</button>
+    <button onclick="showQuestion('q20')">Q20</button>
+    <button onclick="showQuestion('q21')">Q21</button>
+    <button onclick="showQuestion('q22')">Q22</button>
+    <button onclick="showQuestion('q23')">Q23</button>
+</div>
+        <!-- QUESTION 1 -->
+    <div class="answer-box" id="q1" hidden>
+        <h3>Q1. Verify that you are in your home directory.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>pwd</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>/c/Users/user</pre>
+    </div>
+      
+
+    <!-- QUESTION 2 -->
+    <div class="answer-box" id="q2" hidden>
+        <h3>Q2. Make the directory "adir".</h3>
+
+        <h4>COMMAND</h4>
+        <pre>mkdir adir</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+
+    <!-- QUESTION 3 -->
+    <div class="answer-box" id="q3" hidden>
+        <h3>Q3. List files to verify that "adir" was created.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>adir/</pre>
+    </div>
+
+
+    <!-- QUESTION 4 -->
+    <div class="answer-box" id="q4" hidden>
+        <h3>Q4. Change directory to "adir".</h3>
+
+        <h4>COMMAND</h4>
+        <pre></pre>
+
+        <h4>OUTPUT</h4>
+        <pre></pre>
+    </div>
+
+
+        <!-- QUESTION 5 -->
+    <div class="answer-box" id="q5" hidden>
+        <h3>Q5. Verify that you have changed directory.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>pwd</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>/c/Users/user/adir</pre>
+    </div>
+
+    <!-- QUESTION 6 -->
+    <div class="answer-box" id="q6" hidden>
+        <h3>Q6. Create the file “testfile” and put your name and address in it.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>touch testfile <br>cat >> testfile <br> Name :Riddhima Sharma<br> Address : Ajmer</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+
+    <!-- QUESTION 7 -->
+    <div class="answer-box" id="q7" hidden>
+        <h3>Q7. Verify that the file “testfile” exists.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>testfile</pre>
+    </div>
+<!-- QUESTION 8 -->
+    <div class="answer-box" id="q8" hidden>
+        <h3>Q8. Display the contents of the file “testfile” on screen.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cat testfile</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Name :Riddhima Sharma\nAddress : Ajmer</pre>
+   
+</div>
+<!-- QUESTION 9 -->
+    <div class="answer-box" id="q9" hidden>
+        <h3>Q9. Make a copy of the file “testfile” to another file named as “Secondfile”.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cp testfile Secondfile</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 10 -->
+    <div class="answer-box" id="q10" hidden>
+        <h3>Q10. Verify that the files “testfile” and “Secondfile” both exists.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Secondfile testfile</pre>
+    </div>
+
+<!-- QUESTION 11 -->
+    <div class="answer-box" id="q11" hidden>
+        <h3>Q11. Display the contents of both files</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cat testfile Secondfile</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Name :Riddhima Sharma\nAddress : Ajmer</pre>
+        <pre>Name :Riddhima Sharma\nAddress : Ajmer</pre>          
+    </div>
+
+<!-- QUESTION 12 -->
+    <div class="answer-box" id="q12" hidden>
+        <h3>Q12. Delete the file “testfile”.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>rm testfile</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+   
+</div>
+<!-- QUESTION 13 -->
+    <div class="answer-box" id="q13" hidden>
+        <h3>Q13. Verify that the “testfile” has been deleted.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Secondfile</pre>
+
+</div>
+<!-- QUESTION 14 -->
+    <div class="answer-box" id="q14" hidden>
+        <h3>Q14. Clear the screen.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>clear</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 15 -->
+    <div class="answer-box" id="q15" hidden>
+        <h3>Q15. Rename “Secondfile” to “thefile”.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>mv Secondfile thefile <br> ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>thefile</pre>
+    </div>
+
+<!-- QUESTION 16 -->
+    <div class="answer-box" id="q16" hidden>
+        <h3>Q16. Make a directory name as “Decole”. And copy “thefile” in “Decole” directory.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>mkdir Decole <br>ls <br>cp thefile Decole/</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Decole/  thefile</pre>
+    </div>
+<!-- QUESTION 17 -->
+    <div class="answer-box" id="q17" hidden>
+        <h3>Q17. Remove “thefile” from the current directory.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>rm thefile</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 18 -->
+    <div class="answer-box" id="q18" hidden>
+        <h3>Q18. Verify that the “thefile” has been removed.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>3D Objects'/           
+             Linux/\nASSIGNMENT9.HTML  
+             List.html\nAppData/  
+            'Local Settings'@\n'Application Data'@    
+             Music/\n'Assignment 6.html'   
+            'My Documents'@\nCity    
+             NIRMAL.html\nContacts/  
+             NTUSER.DAT\nCookies@    
+             NTUSER.DAT{0a92886a-5610-11f0-8b47-345a601a9eb3}.TM.blf\nDecole/  
+             NTUSER.DAT{0a92886a-5610-11f0-8b47-345a601a9eb3}.TMContainer00000000000000000001.regtrans-ms\nDesktop/   
+             NTUSER.DAT{0a92886a-5610-11f0-8b47-345a601a9eb3}.TMContainer00000000000000000002.regtrans-ms\nDocuments/  
+             NetHood@\nDownloads/   
+            'Nirmal 10.html'\nFavorites/     
+            'Nirmal Assignment 6.html'\nHOME.HTML      
+            'Nirmal Soni assignment 10.html'\nLinks/   
+             OneDrive/"
+</pre>
+    </div>
+
+<!-- QUESTION 19 -->
+    <div class="answer-box" id="q19" hidden>
+        <h3>Q19. Remove the directory “adir”.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cd .. <br> rm -r adir/</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+
+</div>
+<!-- QUESTION 20 -->
+    <div class="answer-box" id="q20" hidden>
+        <h3>Q20. Verify that “thefile” and “adir” are gone from your home directory.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>3D Objects'/
+            <br>ASSIGNMENT9.HTML
+            <br>AppData/
+            <br>'Application Data'@
+            <br>'Assignment 6.html'
+            <br>Contacts/
+            <br>Cookies@
+            <br>Desktop/
+            <br>Documents/
+            <br>Downloads/
+            <br>Favorites/
+            <br>HOME.HTML
+            <br>Links/
+            <br>Linux/
+            <br>List.html
+            <br>'Local Settings'@
+            <br>Music/
+            <br>'My Documents'@
+            <br>NIRMAL.html
+            <br>NTUSER.DAT
+            <br>NTUSER.DAT{0a92886a-5610-11f0-8b47-345a601a9eb3}.TM.blf
+            <br>NTUSER.DAT{0a92886a-5610-11f0-8b47-345a601a9eb3}.TMContainer00000000000000000001.regtrans-ms
+            <br>NTUSER.DAT{0a92886a-5610-11f0-8b47-345a601a9eb3}.TMContainer00000000000000000002.regtrans-ms
+            <br>NetHood@
+            <br>'Nirmal 10.html'
+            <br>'Nirmal Assignment 6.html'
+            <br>'Nirmal Soni assignment 10.html'
+            <br>OneDrive/
+            <br>Pictures/
+            <br>Position.html
+            <br>PrintHood@
+            <br>Q1.py
+            <br>Recent@
+            <br>'Saved Games'/
+            <br>Searches/
+            <br>SendTo@
+            <br>'Start Menu'@
+            <br>Templates@
+            <br>Videos/
+            <br>'assignment 10.html'
+            <br>assignment10.py
+            <br>assignment4.py
+            <br>commands/
+            <br>dir1/
+            <br>'first file.html'
+            <br>ntuser.dat.LOG1
+            <br>ntuser.dat.LOG2
+            <br>ntuser.ini"
+</pre>
+</div>
+<!-- QUESTION 21 -->
+    <div class="answer-box" id="q21" hidden>
+        <h3>Q21. Create hidden file named as “hiddenfile1”.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>touch .hiddenfile</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+
+<!-- QUESTION 22 -->
+    <div class="answer-box" id="q22" hidden>
+        <h3>Q22. Create hidden directory named as “hiddenfolder”.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>mkdir .hiddenfolder</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+
+<!-- QUESTION 23 -->
+    <div class="answer-box" id="q23" hidden>
+        <h3>Q23. Display all files and also display hidden files and directories.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>ls-a</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>./<br>../ <br>android/<br>.bash_history <br>.gradle/<br>.hiddenfile<br>.hiddenfolder/<br>.skiko/"
+}]</pre>
+
+</div>  
+         </section>
+
+    <!-- ASSIGNMENT 2 -->
+
+    <section class="assignment">
+
+        <div class="terminal-header">
+            <h2>Assignment 2</h2>
+        </div>
+<div class="question-grid">
+    <button onclick="showQuestion('aq1')">Q1</button>
+    <button onclick="showQuestion('aq2')">Q2</button>
+    <button onclick="showQuestion('aq3')">Q3</button>
+    <button onclick="showQuestion('aq4')">Q4</button>
+    <button onclick="showQuestion('aq5')">Q5</button>
+    <button onclick="showQuestion('aq6')">Q6</button>
+    <button onclick="showQuestion('aq7')">Q7</button>
+    <button onclick="showQuestion('aq8')">Q8</button>
+    <button onclick="showQuestion('aq9')">Q9</button>
+    <button onclick="showQuestion('aq10')">Q10</button>
+    <button onclick="showQuestion('aq11')">Q11</button>
+    <button onclick="showQuestion('aq12')">Q12</button>
+    <button onclick="showQuestion('aq13')">Q13</button>
+    <button onclick="showQuestion('aq14')">Q14</button>
+    <button onclick="showQuestion('aq15')">Q15</button>
+    <button onclick="showQuestion('aq16')">Q16</button>
+    <button onclick="showQuestion('aq17')">Q17</button>
+    <button onclick="showQuestion('aq18')">Q18</button>
+    <button onclick="showQuestion('aq19')">Q19</button>
+       </div>
+        <!-- QUESTION 1 -->
+    <div class="answer-box" id="aq1" hidden>
+        <h3>Q1. Create a file named as “City” and write names of any 5 cities in it.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cat > City<br>Ajmer<br>Jaipur<br>Udaipur<br>Jodhpur<br>Kota</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+        <!-- QUESTION 2 -->
+    <div class="answer-box" id="aq2" hidden>
+        <h3>Q2. Display the contents of “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cat City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Ajmer<br>Jaipur<br>Udaipur<br>Jodhpur<br>Kota</pre>
+    </div>
+        <!-- QUESTION 3 -->
+    <div class="answer-box" id="aq3" hidden>
+        <h3>Q3. Append 5 cities in “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cat >> City<br>Indore<br>Beawar<br>Mumbai<br>Delhi<br>Shimla</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+       <!-- QUESTION 4 -->
+    <div class="answer-box" id="aq4" hidden>
+        <h3>Q4. Display the contents of “City” file with line numbers.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cat-n City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>City<br>1 Ajmer<br>2 Beawar<br>3 Jaipur<br>4 Manali<br>5 Shimla<br>6 Indore<br>7 Mumbai<br>8 Delhi<br>9 Kota<br>10 Udaipur</pre>
+    </div>
+        <!-- QUESTION 5 -->
+    <div class="answer-box" id="aq5" hidden>
+        <h3>Q5. Sort the contents of “City” file in ascending and descending order..</h3>
+
+        <h4>COMMAND</h4>
+        <pre>sort -r City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Shimla<br>Udaipur<br>Mumbai<br>Manali<br>Kota<br>Japiur<br>Indore<br>Delhi<br>Beawar<br>Ajmer</pre>
+ </pre>
+    </div>
+        <!-- QUESTION 6 -->
+    <div class="answer-box" id="aq6" hidden>
+        <h3>Q6. Sort the contents of “City” file and redirect sorted output to another file (No changes in original file).</h3>
+
+        <h4>COMMAND</h4>
+        <pre>sort City > Sorted City\ncat sorted City"</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Ajmer<br>Ajmer<br>Beawer<br>Beawer<br>Delhi<br>Delhi<br>Indore<br>Indore<br>Jaipur<br>Jaipur<br>Jodhpur<br>Jodhpur<br>Kota<br>Kota<br>Shimla<br>Shimla<br>Udaipur<br>Udaipur<br><br>Ajmer<br>Beawer<br>Jaipur<br>Manali<br>Shimla<br>Indore<br>Mumbai<br>Delhi<br>Kota<br>Udaipur</pre>
+    </div>
+        <!-- QUESTION 7 -->
+    <div class="answer-box" id="aq7" hidden>
+        <h3>!7. Copy “City” file to “City1” file which is present in “Decole” directory. (Using cp command).</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cp City Decole/City1</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+        <!-- QUESTION 8 -->
+    <div class="answer-box" id="aq8" hidden>
+        <h3>Q8. Create alias of following commands: a. mkdir  b. ls –l  c. rmdir  d. rm –r.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>alias md="mkdir"<br>md alias<br>alias ll="ls -l"<br>alias rd="rmdir"<br>alias rd="rm -r"</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+        <!-- QUESTION 9 -->
+    <div class="answer-box" id="aq9" hidden>
+        <h3>Q9. Display count of lines, words and characters in “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>wc City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>10 10 67 City</pre>
+    </div>
+        <!-- QUESTION 10 -->
+    <div class="answer-box" id="aq10" hidden>
+        <h3>Q10. Write a command to search a string in “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>grep "Delhi" City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Delhi</pre>
+    </div>
+<!-- QUESTION 11 -->
+    <div class="answer-box" id="aq11" hidden>
+        <h3>Q11. Write a command to display only top 3 lines of “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>head -n 3 City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Ajmer<br>Jaipur<br>Udaipur</pre>
+    </div>
+           <!-- QUESTION 12 -->
+    <div class="answer-box" id="aq12" hidden>
+        <h3>Q12. Write a command to display only last 5 lines from"City"file</h3>
+
+        <h4>COMMAND</h4>
+        <pre>tail -n 5 City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>Indore<br>Shimla<br>Manali<br>Delhi<br>Mumbai</pre>
+    </div>
+<!-- QUESTION 13 -->
+    <div class="answer-box" id="aq13" hidden>
+        <h3>Q13. Display the calendar of current year.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cal</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 14 -->
+    <div class="answer-box" id="aq14" hidden>
+        <h3>Q14. Display the calendar of previous, current and next month.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>cal -3</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 15 -->
+    <div class="answer-box" id="aq15" hidden>
+        <h3>Q9. Display count of lines, words and characters in “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>wc City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>10 10 67 City</pre>
+    </div>
+<!-- QUESTION 16 -->
+    <div class="answer-box" id="aq16" hidden>
+        <h3>Q16. Compress the “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>gzip City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 17 -->
+    <div class="answer-box" id="aq17" hidden>
+        <h3>Q17. Decompress the “City” file.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>gzip -d City</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>(no output)</pre>
+    </div>
+<!-- QUESTION 18 -->
+    <div class="answer-box" id="aq18" hidden>
+        <h3>Q18. Calculate the given expression</h3>
+
+        <h4>COMMAND</h4>
+        <pre>$ expr 20+30 </pre>
+
+        <h4>OUTPUT</h4>
+        <pre>50</pre>
+    </div>
+<!-- QUESTION 19 -->
+
+    <div class="answer-box" id="aq19" hidden>
+         <h3>Q19a. Display the prime factors of 10.</h3>
+
+        <h4>COMMAND</h4>
+        <pre>factor 10</pre>
+
+        <h4>OUTPUT</h4>
+        <pre>10: 2 5</pre>
+    </div> 
+</div>
+    </section>
+      <!-- ASSIGNMENT 3 -->
+
+    <section class="assignment">
+        <div class="terminal-header">
+             <h2>Assignment 3</h2>
+        </div>
+           <div class="answers">
+
+            <details id="q3">
+                <summary>Write a shell script to input a three digit number and print sum of its digits.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter three digit number"
+read number
+sum=0
+while [ $number -gt 0 ]
+do
+  digit=$((number%10))
+  sum=$((sum+digit))
+  number=$((number/10))
+done
+echo "Sum of digits is $sum"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./Assi3.sh
+Enter three digit number
+123
+Sum of digits is 6</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 4 -->
+    <section class="assignment">  
+      <div class="terminal-header">
+         <h2>Assignment 4</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q4">
+                <summary>Write a shell script to marks of a student in 3 subjects and display his percentage.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Subject One Marks"
+read m1
+echo "Subject Two Marks"
+read m2
+echo "Subject Three Marks"
+read m3
+total=$((m1+m2+m3))
+percentage=$((total*100/300))
+echo "Total Marks are $total"
+echo "Percentage is $percentage %"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./Assi4.sh
+Subject One Marks
+90
+Subject Two Marks
+80
+Subject Three Marks
+70
+Total Marks are 240
+Percentage is 80 %</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 5 -->
+
+    <section class="assignment">
+    <div class="terminal-header">
+               <h2>Assignment 5</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q5">
+                <summary>Write a shell script to input two numbers and print largest of them.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter First Number"
+read a
+
+echo "Enter Second Number"
+read b
+
+if [ $a -gt $b ]
+then
+        echo "$a id a largest Number"
+else
+        echo "$b is a largest Number"
+fi
+                </pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./Assi5.sh
+Enter First Number
+56
+Enter Second Number
+65
+65 is a largest number</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 6 -->
+
+    <section class="assignment">
+   <div class="terminal-header">
+           <h2>Assignment 6</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q6">
+                <summary>Write a shell script to accept the age of three students and find out the difference. between the age of eldest and youngest student.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter Age of student one"
+read a
+
+echo "Enter age of student two"
+read b
+
+echo "Enter age of student three"
+read c
+
+if [ $a -gt $b] && [ $a -gt $c ]
+then
+        eldest=$a
+elif [ $b -gt $a ] && [ $b -gt $c ]
+then
+        eldest=$b
+else
+        eldest=$c
+fi
+
+if [ $a -lt $b] && [ $a -lt $c ]
+then
+        youngest=$a
+elif [ $b -lt $a ] && [ $b -lt $c ]
+then
+        youngest=$b
+else
+        youngest=$c
+fi
+
+diff=$((eldest-youngest))
+
+echo "youngest age is $youngest"
+echo "eldest age is $eldest"
+echo "difference is $diff"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./Assi6.sh
+Enter Age of Student One
+23
+Enter Age of Student Two
+24
+Enter Enter Age of Student Three 
+22
+Yougest Age is 23 
+Eldest Age is 24
+Difference is 1</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 7 -->
+
+    <section class="assignment">
+   <div class="terminal-header">
+             <h2>Assignment 7</h2>
+        </div>
+         <div class="answers">
+
+            <details id="q7">
+                <summary>Write a shell script to accept an operator and two numbers from the user and display result.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter First number"
+read a 
+
+echo "Enter Second number"
+read b
+
+echo "Enter operator (+,-,/,*)"
+read op
+
+case $op in
+	+)
+		result=$((a+b))
+		;;
+
+	-)
+		result=$((a-b))
+		;;
+	/)
+		result=$((a/b))
+		;;
+	\*)
+		result=$((a*b))
+		;;
+	*)
+		echo "Invalid Operator"
+		;;
+esac 
+
+echo "Result for ($op) is $result"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./assi7.sh 
+Enter First Number
+12 
+Enter Second Number 
+10
+Enter Operator (+,-,/,*)
++
+Result For (+) is 22</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+      <!-- ASSIGNMENT 8 -->
+
+    <section class="assignment">
+      <div class="terminal-header">
+              <h2>Assignment 8</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q8">
+                <summary>Write a shell script to input a number and print its factorial.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter a number"
+read num
+
+i=1
+fact=1
+
+while [ $i -le $num ]
+do
+	fact=$((fact*i))
+	i=$((i+1))
+done
+echo "factorial of $num is $fact"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./Assi8.sh
+Enter a Number
+5 
+Factorial of 5 is 120</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 9 -->
+
+    <section class="assignment">
+  <div class="terminal-header">
+        <h2>Assignment 9</h2>
+        </div>
+       <div class="answers">
+
+            <details id="q9">
+                <summary>Write a shell script to input a number and print its reverse.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter a number:"
+read num
+
+reverse=0
+
+while [ $num -gt 0 ]
+do
+    remainder=$((num % 10))
+    reverse=$((reverse * 10 + remainder))
+    num=$((num / 10))
+done
+
+echo "Reverse of the number is: $reverse"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./assi9.sh
+Enter a Number
+123
+Reverse of 0 is 321</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 10 -->
+
+    <section class="assignment">
+  <div class="terminal-header">
+    <h2>Assignment 10</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q10">
+                <summary>Write a shell script to input 10 numbers in an array and sort them in ascending order.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter 10 numbers"
+for (( i=0; i<10; i++))
+do 
+	read arr[i]
+done
+    
+for(( i=0; i<10; i++ ))
+do
+for(( j=i+1 ; j<10 ; j++))
+do
+	if [ ${arr[i]} -gt ${arr[j]} ]
+	then
+		temp=${arr[i]}
+		arr[i]=${arr[j]}
+		arr[j]=$temp
+	fi
+done
+done
+echo "Number in Ascending order are"
+for((i=0;i<10;i++))
+    do
+echo-n"${arr[$i]}"
+done
+</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./assi10.sh
+Enter 10 Numbers
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+Numbers in Ascending order are
+1 2 3 4 5 6 7 8 9 10
+</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+                       <!-- ASSIGNMENT 11 -->
+
+    <section class="assignment">
+  <div class="terminal-header">
+            <h2>Assignment 11</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q11">
+                <summary>Write a shell script to input 10 numbers in an array and find the count of prime numbers.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>cout=0<br>echo "Enter 10 number:"
+for ((i=0;i<10;i++))
+do
+	   read arr[$i]
+done
+for ((i=0; i<10; i++))
+do
+	   num=${arr[$i]}
+   	flag=0 
+	if [ $num -lt 2 ]
+	   then 
+      		flag=1
+   	else
+for ((j=2; j*j<=num; j++))
+	      	do
+if [ $((num % j)) -eq 0 ]
+then
+flag=1
+	break
+fi
+	done
+fi
+if [ $flag -eq 0 ]  
+	    then
+   count=$((count+1))
+fi 
+ done 
+echo "total prime number are: $count</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./assi11.sh
+Enter 10 Numbers
+2
+4
+5
+7
+8
+11
+13
+15
+17
+20
+Total Prime Numbers are :7</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 12 -->
+
+    <section class="assignment">
+  <div class="terminal-header">
+       <h2>Assignment 12</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q12">
+                <summary>Write a shell script to concatenate two strings.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter string one"
+read str1
+
+echo "Enter String two"
+read str2
+
+concat="$str1$str2"
+
+echo "Concatenation of two strings is $concat"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$/assi12.sh
+Enter string one
+String1 Enter String two
+String2 Concatination of two strings is String1String2</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 13 -->
+
+    <section class="assignment">
+  <div class="terminal-header">
+            <h2>Assignment 13</h2>
+        </div>
+        <div class="answers">
+
+            <details id="q13">
+                <summary>Write a shell script to convert a string into upper case and lower case.</summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter a String"
+read str
+                    
+upper=${str^^} 
+lower=${str,,}
+
+echo "Uppercase String is $upper"
+echo "Lowercase String is $lower"</pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./assi13.sh
+Enter a String
+String Uppercase String is STRING
+Lowercase String is string
+</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+<!-- ASSIGNMENT 14 -->
+
+    <section class="assignment">
+  <div class="terminal-header">
+                <h2>Assignment 14</h2>
+        </div>
+         <div class="answers">
+
+            <details id="q14">
+                <summary>Write a shell script to print number is Armstrong or not. </summary>
+
+                <h3>SCRIPT</h3>
+
+                <pre>echo "Enter a Number"
+read num
+
+temp=$num
+sum=0 
+len=${#num}
+while ($temp-gt 0]
+
+do
+digit-$((temp%10))
+power=$((digit**len))
+sum=$((sum+power))
+temp=$((temp/10))
+
+done
+if [ $sum-eq $num] then
+echo "$num is Armstrong Number"
+else
+echo "$num is not a Armstrong Number"
+fi
+                </pre>
+
+                <h3>OUTPUT</h3>
+
+                <pre>$ ./Assi14.sh
+Enter a Number
+153
+153 153 is Armstrong Number
+
+</pre>
+
+            </details>
+
+        </div>
+
+    </section>
+                      
+    <footer>
+        <p>Linux Shell Script Practical Assignments</p>
+        <h3>Crafted by Riddhima Sharma</h3>
+        <small>BCA Student | Semester 1</small>
+    </footer>
+
+</div>
+
+<script>
+function showQuestion(id) {
+  const selected = document.getElementById(id);
+  if (!selected) return;
+
+  const section = selected.closest(".assignment");
+  if (section) {
+    section.querySelectorAll(".answer-box").forEach(box => {
+      box.hidden = true;
+      box.classList.remove("active");
+    });
+    section.querySelectorAll("details").forEach(item => {
+      if (item !== selected) item.open = false;
+    });
+  }
+
+  if (selected.classList.contains("answer-box")) {
+    selected.hidden = false;
+    selected.classList.add("active");
+  } else if (selected.tagName.toLowerCase() === "details") {
+    selected.open = true;
+  }
+
+  selected.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+</script>
+</body>
+</html>

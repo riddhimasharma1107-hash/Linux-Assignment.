@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux | Assignments</title>
+    <link rel="stylesheet" href="style.css">
+  <style>
+  
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101b2b;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f7eee4;
+    min-height: 100vh;
+}
+
+/* MAIN CONTAINER - PC / LAPTOP */
+
+.mobile-container {
+    width: 100%;
+    max-width: 1250px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 45px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* HERO CARD */
+
+.hero-card {
+    position: relative;
+    overflow: hidden;
+    background: #1d2c40;
+    border: 1px solid #33465b;
+    border-radius: 35px 35px 65px 35px;
+    padding: 75px 85px;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* BACKGROUND SHAPE */
+
+.bottom-shape {
+    position: absolute;
+    bottom: -100px;
+    left: -70px;
+    width: 280px;
+    height: 280px;
+    background: #344d64;
+    border-radius: 50%;
+}
+
+/* CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    width: 100%;
+    max-width: 800px;
+}
+
+/* TAG */
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #293b50;
+    border: 1px solid #536478;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    color: #f7c4ae;
+    margin-bottom: 35px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #f0a48b;
+    border-radius: 50%;
+}
+
+/* HEADING */
+
+h1 {
+    font-size: clamp(75px, 10vw, 130px);
+    font-weight: 900;
+    letter-spacing: -5px;
+    color: #f7eee4;
+    line-height: 1.05;
+}
+
+h1 span {
+    color: #e99a7d;
+}
+
+h2 {
+    font-size: 30px;
+    margin-top: 25px;
+    color: #f7eee4;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* COURSE */
+
+.course {
+    font-size: 16px;
+    color: #b9c6d4;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+.course span {
+    color: #e99a7d;
+}
+
+/* DIVIDER */
+
+.line {
+    width: 70px;
+    height: 2px;
+    background: #e99a7d;
+    margin: 30px 0;
+}
+
+/* DESCRIPTION */
+
+.description {
+    color: #c4ced9;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+/* EXPLORE BUTTON */
+
+.explore-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    min-height: 65px;
+    padding: 18px 25px;
+    background: #e99a7d;
+    color: #172335;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 18px 18px 18px 5px;
+    transition: 0.3s ease;
+}
+
+.arrow {
+    font-size: 24px;
+}
+
+.explore-btn:hover {
+    background: #f7c4ae;
+    transform: translateY(-3px);
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: flex-start;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #f7eee4;
+    font-size: 15px;
+    border-bottom: 1px solid #536478;
+    padding-bottom: 8px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #e99a7d;
+    border-color: #e99a7d;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+footer p {
+    color: #e99a7d;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .mobile-container {
+        width: 100%;
+        max-width: 100%;
+        min-height: 100vh;
+        padding: 20px 15px;
+    }
+
+    .hero-card {
+        min-height: 550px;
+        padding: 35px 25px;
+        border-radius: 25px 25px 45px 25px;
+    }
+
+    .bottom-shape {
+        width: 200px;
+        height: 200px;
+        bottom: -80px;
+        left: -60px;
+    }
+
+    .tag {
+        font-size: 11px;
+        padding: 9px 12px;
+        gap: 8px;
+        margin-bottom: 35px;
+        letter-spacing: 1px;
+    }
+
+    .dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    h1 {
+        font-size: clamp(55px, 15vw, 75px);
+        letter-spacing: -3px;
+    }
+
+    h2 {
+        font-size: 22px;
+        margin-top: 18px;
+    }
+
+    .course {
+        font-size: 13px;
+    }
+
+    .line {
+        margin: 25px 0;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.8;
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .explore-btn {
+        min-height: 58px;
+        padding: 15px 18px;
+        font-size: 14px;
+    }
+
+    .arrow {
+        font-size: 21px;
+    }
+
+    .social-links {
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .social-links a {
+        font-size: 13px;
+    }
+
+    footer {
+        padding: 25px 10px;
+    }
+
+    footer p {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+}
+ </style>
+</head>
+<body>
+
+
+    <main class="mobile-container">
+
+        <section class="hero-card">
+            <div class="tag">
+                <span class="dot"></span>
+                BCA STUDENT PORTFOLIO
+            </div>
+
+            <div class="hero-content">
+
+                <h1>Linux<span>.</span></h1>
+
+                <h2>Riddhima Sharma</h2>
+
+                <p class="course">
+                    BCA <span>|</span> Semester 1
+                </p>
+
+                <div class="line"></div>
+
+                <p class="description">
+                    Explore my Linux Shell Script assignments,
+                    practical programs and coding journey.
+                </p>
+
+                <a href="assignment.html"
+                   class="explore-btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Explore Assignments
+                    <span class="arrow">↗</span>
+
+                </a>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/riddhimasharma1107-hash"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://linkedin.com/in/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="bottom-shape"></div>
+        </section>
+
+        <footer>
+            <p>CRAFTED WITH PASSION</p>
+        </footer>
+
+    </main>    
+</body>
+</html>
+

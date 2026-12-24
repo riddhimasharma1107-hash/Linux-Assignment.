@@ -1,0 +1,264 @@
+/* Linux Practical Assignments — coordinated desktop + mobile styling */
+:root {
+  --page: #101827;
+  --panel: #1b2a3e;
+  --panel-light: #24364b;
+  --panel-hover: #30475f;
+  --border: #40566e;
+  --text: #e8f1fa;
+  --muted: #9cb0c6;
+  --accent: #6fded8;
+  --warm: #f7c4ae;
+  --terminal: #111b29;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth; 
+}
+body {
+  background: radial-gradient(circle at top, #1b2c42 0, var(--page) 48%);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+.container {
+  width: min(1180px, 94%);
+  margin: 0 auto;
+  padding: 32px 0 24px;
+}
+.bottom-shape {
+    position: absolute;
+    bottom: -100px;
+    left: -70px;
+    width: 280px;
+    height: 280px;
+    background: #344d64;
+    border-radius: 50%;
+}
+header {
+  text-align: center;
+  border:1px solid white;
+  height:120px;
+  width:100%;
+  font-size: 1.5rem;
+  padding: 3px 22px;
+  margin-bottom: 30px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1b2a3e, #24364b);
+  box-shadow: 0 14px 35px #0003;
+}
+header h1 {
+  color: var(--accent);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: .5px;
+  margin-bottom: 8px;
+}
+header p {
+  color: var(--warm); font-size: 1.05rem;
+}
+.bottom-shape {
+    position: absolute;
+    width: 350px;
+    height: 300px;
+    background: #31546d;
+    border-radius: 50%;
+    bottom: -120px;
+    left: -100px;
+    z-index: -1;
+    pointer-events: none;
+}
+.assignment {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0 0 28px;
+  box-shadow: 0 12px 28px #0002;
+  height: auto;
+  width: 100%;
+}
+.terminal-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 24px;
+  background: var(--panel-light);
+  border-bottom: 1px solid var(--border);
+}
+.terminal-header span {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  flex: 0 0 12px;
+}
+.red { background: #ff7888; }
+.yellow { background: #ffc76d; }
+.green { background: #62d9b0; }
+.terminal-header h2 {
+  color: var(--accent);
+  font-size: 1.3rem;
+  margin-left: 8px;
+}
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 12px;
+  padding: 22px 24px;
+  border-bottom: 1px solid var(--border);
+}
+.question-grid button {
+  min-height: 48px;
+  padding: 10px 14px;
+  background: #25384e;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.question-grid button:hover,
+.question-grid button:focus-visible {
+  background: var(--accent);
+  color: var(--page);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px #6fded833;
+  outline: none;
+}
+.question-grid.single-question {
+  grid-template-columns: minmax(180px, 260px);
+}
+.answer-box, details {
+  background: var(--panel-light);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  margin: 20px 24px;
+  overflow: hidden;
+  scroll-margin-top: 20px;
+}
+.answer-box[hidden] { display: none !important; }
+.answer-box.active { animation: reveal .25s ease-out; }
+.answers { padding: 1px 0 12px; }
+details summary {
+  padding: 20px 24px;
+  font-size: 1.02rem;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+}
+details summary::-webkit-details-marker 
+{ display: none; }
+details summary::before {
+  content: "+";
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-right: 12px;
+}
+details[open] summary::before 
+{ content: "−"; }
+details[open] summary {
+  background: var(--panel-hover);
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+}
+.answer-box h3, details h3 {
+  font-size: .78rem;
+  color: var(--accent);
+  letter-spacing: 1.8px;
+  padding: 20px 24px 8px;
+}
+.answer-box h4 {
+  font-size: .78rem;
+  color: var(--accent);
+  letter-spacing: 1.5px;
+  padding: 18px 24px 8px;
+}
+pre {
+  display: block;
+  background: var(--terminal);
+  color: #d3e4ef;
+  border-left: 4px solid var(--accent);
+  margin: 0 24px 20px;
+  padding: 18px 20px;
+  border-radius: 10px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: .92rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow-x: auto;
+}
+footer {
+  text-align: center;
+  padding: 32px 15px 20px;
+  margin-top: 12px;
+  border-top: 1px solid var(--border);
+}
+footer p { color: var(--muted); font-size: .95rem; }
+footer h3 { color: var(--accent); font-size: 1.2rem; margin: 10px 0; }
+footer small { color: var(--muted); font-size: .85rem; }
+.notice {
+  background: var(--panel-light);
+  color: var(--warm);
+  border: 1px solid var(--border);
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 12px;
+}
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 100%;
+    padding: 14px 12px;
+  }
+  header { 
+    padding: 25px 14px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+  }
+  header p { font-size: .9rem; }
+  .assignment { margin-bottom: 20px; border-radius: 15px; }
+  .terminal-header { padding: 15px; gap: 8px; }
+  .terminal-header h2 { font-size: 1.05rem; }
+  .question-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+    padding: 16px;
+  }
+  .bottom-shape {
+    position: absolute;
+    width: 350px;
+    height: 300px;
+    background: #31546d;
+    border-radius: 50%;
+    bottom: -120px;
+    left: 100px;
+    z-index: -1;
+    pointer-events: none;
+}
+  .question-grid button { min-height: 44px; padding: 9px 6px; font-size: .88rem; }
+  .question-grid.single-question { grid-template-columns: 1fr; }
+  .answer-box, details { margin: 14px 12px; border-radius: 12px; }
+  details summary { padding: 16px; font-size: .92rem; }
+  .answer-box h3, details h3, .answer-box h4 { padding-left: 16px; padding-right: 16px; }
+  pre { margin: 0 16px 16px; padding: 14px; font-size: .8rem; }
+  footer { padding: 24px 10px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+
